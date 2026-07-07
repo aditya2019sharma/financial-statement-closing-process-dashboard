@@ -1,0 +1,40 @@
+account_id,account_name,account_type,account_subtype,normal_balance,is_active
+10000,Cash and Cash Equivalents,Asset,Current Asset,Debit,True
+10100,Petty Cash,Asset,Current Asset,Debit,True
+10500,Accounts Receivable,Asset,Current Asset,Debit,True
+10600,Allowance for Doubtful Accounts,Asset,Current Asset,Credit,True
+11000,Inventory,Asset,Current Asset,Debit,True
+11500,Prepaid Expenses,Asset,Current Asset,Debit,True
+12000,"Property, Plant & Equipment",Asset,Fixed Asset,Debit,True
+12100,Accumulated Depreciation,Asset,Fixed Asset,Credit,True
+12500,Intangible Assets,Asset,Fixed Asset,Debit,True
+13000,Goodwill,Asset,Fixed Asset,Debit,True
+14000,Long-Term Investments,Asset,Long-Term Asset,Debit,True
+20000,Accounts Payable,Liability,Current Liability,Credit,True
+20500,Accrued Liabilities,Liability,Current Liability,Credit,True
+21000,Short-Term Debt,Liability,Current Liability,Credit,True
+21500,Income Tax Payable,Liability,Current Liability,Credit,True
+22000,Deferred Revenue,Liability,Current Liability,Credit,True
+25000,Long-Term Debt,Liability,Long-Term Liability,Credit,True
+25500,Deferred Tax Liability,Liability,Long-Term Liability,Credit,True
+26000,Lease Liability,Liability,Long-Term Liability,Credit,True
+30000,Common Stock,Equity,Contributed Capital,Credit,True
+30500,Additional Paid-In Capital,Equity,Contributed Capital,Credit,True
+31000,Retained Earnings,Equity,Earned Capital,Credit,True
+31500,Treasury Stock,Equity,Contributed Capital,Debit,True
+40000,Product Revenue,Revenue,Operating Revenue,Credit,True
+40500,Service Revenue,Revenue,Operating Revenue,Credit,True
+41000,Interest Income,Revenue,Other Revenue,Credit,True
+41500,Gain on Sale of Assets,Revenue,Other Revenue,Credit,True
+50000,Cost of Goods Sold,Expense,COGS,Debit,True
+51000,Salaries and Wages,Expense,Operating Expense,Debit,True
+51500,Employee Benefits,Expense,Operating Expense,Debit,True
+52000,Rent Expense,Expense,Operating Expense,Debit,True
+52500,Utilities Expense,Expense,Operating Expense,Debit,True
+53000,Depreciation Expense,Expense,Operating Expense,Debit,True
+53500,Marketing Expense,Expense,Operating Expense,Debit,True
+54000,Professional Fees,Expense,Operating Expense,Debit,True
+54500,Travel and Entertainment,Expense,Operating Expense,Debit,True
+55000,Interest Expense,Expense,Other Expense,Debit,True
+55500,Income Tax Expense,Expense,Other Expense,Debit,True
+56000,Bad Debt Expense,Expense,Operating Expense,Debit,True
